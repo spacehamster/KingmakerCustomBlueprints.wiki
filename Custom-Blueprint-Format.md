@@ -18,10 +18,10 @@ The Blueprint Information File file 'BlueprintInfo.json' lets the mod know which
   ]
 }
 ```
-* Classes - A list of `BlueprintCharacterClass` to be added to the class selection
-* Races - A list of `BlueprintRace` to be added to the class selection
-* Feats - A list of `BlueprintFeature` to be added to the basic feat selection
-* Register - A list of `BlueprintScriptableObject` to be made available to the game
+* Classes - A list of blueprint files of type `BlueprintCharacterClass` to be added to the class selection
+* Races - A list of blueprint files of type `BlueprintRace` to be added to the class selection
+* Feats - A list of blueprint files of type `BlueprintFeature` to be added to the basic feat selection
+* Register - A list of blueprint files of type `BlueprintScriptableObject` to be made available to the game
 
 # Blueprint Format
 ```
