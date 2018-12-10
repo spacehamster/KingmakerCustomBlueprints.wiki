@@ -64,7 +64,7 @@ The Blueprint Information File file `BlueprintInfo.json` lets the mod know which
 A json file located in `CustomBlueprints\Localization\locale.json` of the format 
 ```
 {
-    "CustomBlueprintName":"My Custom Blueprint",
-    "CustomBlueprintDescription":"Description about custom blueprint"
+    "UniqueKey1":"Value",
+    "UniqueKey2":"Value"
 }
 ```
