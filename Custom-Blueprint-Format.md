@@ -18,10 +18,10 @@ The Blueprint Information File file 'BlueprintInfo.json' lets the mod know which
   ]
 }
 ```
-* Classes - A list of blueprint files of type `BlueprintCharacterClass` to be added to the class selection
-* Races - A list of blueprint files of type `BlueprintRace` to be added to the class selection
-* Feats - A list of blueprint files of type `BlueprintFeature` to be added to the basic feat selection
-* Register - A list of blueprint files of type `BlueprintScriptableObject` to be made available to the game
+* Classes (optional) - A list of blueprint files of type `BlueprintCharacterClass` to be added to the class selection
+* Races (optional) - A list of blueprint files of type `BlueprintRace` to be added to the class selection
+* Feats (optional) - A list of blueprint files of type `BlueprintFeature` to be added to the basic feat selection
+* Register (optional) - A list of blueprint files of type `BlueprintScriptableObject` to be made available to the game
 
 # Blueprint Format
 ```
@@ -52,9 +52,9 @@ The Blueprint Information File file 'BlueprintInfo.json' lets the mod know which
   "name": null
 }
 ```
-* $type - the C# class name and assembly
-* Blueprint Refrence - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
-* Resource Refrence - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
-* LocalizedString Reference - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
-* Unity Object Reference - an object containing the field 'InstanceId':`integer`, `$type` and `name` fields are optional. Used to refrence GameObjects, Sprites, Textures and Materials.
-* name - Must be the same name as the blueprint filename without the json suffix. For example file `Data\folder\MyClass.json` must have the name `MyClass`
+* $type (required) - the C# class name and assembly
+* Blueprint Refrence (optional) - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
+* Resource Refrence (optional)  a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
+* LocalizedString Reference (optional) - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
+* Unity Object Reference (optional) - an object containing the field 'InstanceId':`integer`, `$type` and `name` fields are optional. Used to refrence GameObjects, Sprites, Textures and Materials.
+* name (required) - Must be the same name as the blueprint filename without the json suffix. For example file `Data\folder\MyClass.json` must have the name `MyClass`
