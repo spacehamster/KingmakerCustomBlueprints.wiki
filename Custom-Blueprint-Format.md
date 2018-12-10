@@ -52,3 +52,9 @@ The Blueprint Information File file 'BlueprintInfo.json' lets the mod know which
   "name": null
 }
 ```
+* $type - the C# class name and assembly
+* Blueprint Refrence - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
+* Resource Refrence - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
+* LocalizedString Reference - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
+* Unity Object Reference - an object containing the field 'InstanceId':`integer`, `$type` and `name` fields are optional. Used to refrence GameObjects, Sprites, Textures and Materials.
+* name - Must be the same name as the blueprint filename without the json suffix. For example file `Data\folder\MyClass.json` must have the name `MyClass`
