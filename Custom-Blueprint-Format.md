@@ -58,3 +58,21 @@ The Blueprint Information File file `BlueprintInfo.json` lets the mod know which
 * LocalizedString Reference (optional) - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
 * Unity Object Reference (optional) - an object containing the field 'InstanceId':`integer`, `$type` and `name` fields are optional. Used to refrence GameObjects, Sprites, Textures and Materials.
 * name (required) - Must be the same name as the blueprint filename without the json suffix. For example file `Data\folder\MyClass.json` must have the name `MyClass`
+
+# LocalizedStrings
+
+Either a xml file located in `CustomBlueprints\Localization\locale.xml` of the format
+```
+<?xml version="1.0" encoding="utf-8"?>
+<LocalizedStrings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <LocalizedString key="CustomBlueprintName">My Custom Blueprint</LocalizedString>
+  <LocalizedString key="CustomBlueprintDescription">Description about custom blueprint</LocalizedString>
+</LocalizedStrings>
+```
+or a json file located in `CustomBlueprints\Localization\locale.json` of the format 
+```
+{
+    "CustomBlueprintName":"My Custom Blueprint",
+    "CustomBlueprintDescription":"Description about custom blueprint"
+}
+```
