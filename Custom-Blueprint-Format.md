@@ -53,6 +53,9 @@ The Blueprint Information File file `BlueprintInfo.json` lets the mod know which
 }
 ```
 * $type (required) - the C# class name and assembly
+* $copy (optional) - a string of format `Resource:AssetId:Comment` to pre-populate fields from.
+* $replace (optional) - a string of format `Resource:AssetId:Comment`. Replaces fields from existing blueprint instead of creating a new one.
+* $append (optional) - a string of format `Resource:AssetId:Comment`. Append to fields from existing blueprint instead of creating a new one.
 * Blueprint Refrence (optional) - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
 * Resource Refrence (optional)  a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
 * LocalizedString Reference (optional) - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
