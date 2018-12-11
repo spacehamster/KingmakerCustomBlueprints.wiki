@@ -1,7 +1,7 @@
 
 # Blueprint Information File
 
-The Blueprint Information File file `BlueprintInfo.json` lets the mod know which blueprints to load. The file must be placed in `\Steam\steamapps\common\YourGame\Mods\CustomBlueprints\Data\BlueprintInfo.json`.
+The Blueprint Information File file `BlueprintInfo.json` lets the mod know which blueprints to load. The file must be placed in `\Steam\steamapps\common\YourGame\Mods\CustomBlueprints\foleder\BlueprintInfo.json`.
 ```
 {
   "Classes": [
