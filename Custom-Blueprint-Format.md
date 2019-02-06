@@ -56,7 +56,7 @@ The Blueprint Information File file `BlueprintInfo.json` lets the mod know which
 * $copy (optional) - a string of format `Blueprint:AssetId:Comment` to pre-populate fields from.
 * $replace (optional) - a string of format `Blueprint:AssetId:Comment`. Replaces fields from existing blueprint instead of creating a new one.
 * $append (optional) - a string of format `Blueprint:AssetId:Comment`. Append to fields from existing blueprint instead of creating a new one.
-* Blueprint Refrence (optional) - a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
+* Blueprint Refrence (optional) - a string of format `Blueprint:AssetId:Comment` or `File:path.json:Comment`
 * Resource Refrence (optional)  a string of format `Resource:AssetId:Comment` or `File:path.json:Comment`
 * LocalizedString Reference (optional) - a string of format `LocalizedString:Key:Comment` or `CustomString:Key:Comment`
 * Unity Object Reference (optional) - an object containing the field 'InstanceId':`integer`, `$type` and `name` fields are optional. Used to refrence GameObjects, Sprites, Textures and Materials.
